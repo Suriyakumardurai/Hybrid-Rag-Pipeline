@@ -1,0 +1,12 @@
+pinecone
+pinecone-text
+semantic-router
+ragas
+sentence-transformers
+openai
+cohere
+pypdf
+langchain-text-splitters
+python-dotenv
+FlagEmbedding
+transformers<4.45.0

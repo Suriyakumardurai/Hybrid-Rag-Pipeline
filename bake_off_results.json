@@ -1,0 +1,99 @@
+{
+  "minilm_splade": [
+    {
+      "question": "What is the status of TCK-9942?",
+      "ground_truth": "The status of TCK-9942 is IN PROGRESS.",
+      "contexts": [
+        "COMPANY KNOWLEDGE BASE - IT SUPPORT TICKETS AND ONBOARDING\n\nDocument Type: IT Troubleshooting Guide\n\nTicket ID: TCK-9942\nStatus: IN PROGRESS\nAssigned to: EMP-1234\nDescription: The main office router in Building B is experiencing intermittent packet loss. We have rebooted the switch, but the issue persists. The VPN tunnel is also going down occasionally, causing disconnects for remote workers trying to access internal resources.\nResolution Steps Taken: \n1. Restarted Cisco router.\n2. Flushed DNS cache on the main server.\n3. Checking for firmware updates on the edge firewall.\n\nTicket ID: TCK-1001\nStatus: RESOLVED\nAssigned to: EMP-5678\nDescription: User forgot active directory password and is locked out of their laptop.\nResolution Steps Taken: Use the admin console to reset the password and provide a temporary one to the user. User successfully logged in.\n\nDocument Type: HR Policy\nEmployee Onboarding Process:\n- New hires will receive their laptop on day 1. Employee ID (e.g. EMP-9999) must be configured in Active Directory.\n- To request a new mouse or keyword, the manager must submit a request.\n\nBroad Company Vision 2025:\nThe company is moving heavily towards AI-driven workflows. We will be automating repetitive support tasks using large language models and vector databases. The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets. Customer support processes will also undergo an overhaul to speed up ticket classification."
+      ]
+    },
+    {
+      "question": "What happened to the main office router in Building B?",
+      "ground_truth": "It was experiencing intermittent packet loss.",
+      "contexts": [
+        "COMPANY KNOWLEDGE BASE - IT SUPPORT TICKETS AND ONBOARDING\n\nDocument Type: IT Troubleshooting Guide\n\nTicket ID: TCK-9942\nStatus: IN PROGRESS\nAssigned to: EMP-1234\nDescription: The main office router in Building B is experiencing intermittent packet loss. We have rebooted the switch, but the issue persists. The VPN tunnel is also going down occasionally, causing disconnects for remote workers trying to access internal resources.\nResolution Steps Taken: \n1. Restarted Cisco router.\n2. Flushed DNS cache on the main server.\n3. Checking for firmware updates on the edge firewall.\n\nTicket ID: TCK-1001\nStatus: RESOLVED\nAssigned to: EMP-5678\nDescription: User forgot active directory password and is locked out of their laptop.\nResolution Steps Taken: Use the admin console to reset the password and provide a temporary one to the user. User successfully logged in.\n\nDocument Type: HR Policy\nEmployee Onboarding Process:\n- New hires will receive their laptop on day 1. Employee ID (e.g. EMP-9999) must be configured in Active Directory.\n- To request a new mouse or keyword, the manager must submit a request.\n\nBroad Company Vision 2025:\nThe company is moving heavily towards AI-driven workflows. We will be automating repetitive support tasks using large language models and vector databases. The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets. Customer support processes will also undergo an overhaul to speed up ticket classification."
+      ]
+    },
+    {
+      "question": "According to the 2025 vision, what is the goal for MTTR?",
+      "ground_truth": "The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets.",
+      "contexts": []
+    },
+    {
+      "question": "How do new hires receive their equipment?",
+      "ground_truth": "New hires receive their laptop on day 1. Their Employee ID must be configured in Active Directory.",
+      "contexts": []
+    },
+    {
+      "question": "What should a manager do to request a new mouse?",
+      "ground_truth": "To request a new mouse or keyword, the manager must submit a request.",
+      "contexts": []
+    }
+  ],
+  "bgesmall_bm25": [
+    {
+      "question": "What is the status of TCK-9942?",
+      "ground_truth": "The status of TCK-9942 is IN PROGRESS.",
+      "contexts": [
+        "COMPANY KNOWLEDGE BASE - IT SUPPORT TICKETS AND ONBOARDING\n\nDocument Type: IT Troubleshooting Guide\n\nTicket ID: TCK-9942\nStatus: IN PROGRESS\nAssigned to: EMP-1234\nDescription: The main office router in Building B is experiencing intermittent packet loss. We have rebooted the switch, but the issue persists. The VPN tunnel is also going down occasionally, causing disconnects for remote workers trying to access internal resources.\nResolution Steps Taken: \n1. Restarted Cisco router.\n2. Flushed DNS cache on the main server.\n3. Checking for firmware updates on the edge firewall.\n\nTicket ID: TCK-1001\nStatus: RESOLVED\nAssigned to: EMP-5678\nDescription: User forgot active directory password and is locked out of their laptop.\nResolution Steps Taken: Use the admin console to reset the password and provide a temporary one to the user. User successfully logged in.\n\nDocument Type: HR Policy\nEmployee Onboarding Process:\n- New hires will receive their laptop on day 1. Employee ID (e.g. EMP-9999) must be configured in Active Directory.\n- To request a new mouse or keyword, the manager must submit a request.\n\nBroad Company Vision 2025:\nThe company is moving heavily towards AI-driven workflows. We will be automating repetitive support tasks using large language models and vector databases. The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets. Customer support processes will also undergo an overhaul to speed up ticket classification."
+      ]
+    },
+    {
+      "question": "What happened to the main office router in Building B?",
+      "ground_truth": "It was experiencing intermittent packet loss.",
+      "contexts": [
+        "COMPANY KNOWLEDGE BASE - IT SUPPORT TICKETS AND ONBOARDING\n\nDocument Type: IT Troubleshooting Guide\n\nTicket ID: TCK-9942\nStatus: IN PROGRESS\nAssigned to: EMP-1234\nDescription: The main office router in Building B is experiencing intermittent packet loss. We have rebooted the switch, but the issue persists. The VPN tunnel is also going down occasionally, causing disconnects for remote workers trying to access internal resources.\nResolution Steps Taken: \n1. Restarted Cisco router.\n2. Flushed DNS cache on the main server.\n3. Checking for firmware updates on the edge firewall.\n\nTicket ID: TCK-1001\nStatus: RESOLVED\nAssigned to: EMP-5678\nDescription: User forgot active directory password and is locked out of their laptop.\nResolution Steps Taken: Use the admin console to reset the password and provide a temporary one to the user. User successfully logged in.\n\nDocument Type: HR Policy\nEmployee Onboarding Process:\n- New hires will receive their laptop on day 1. Employee ID (e.g. EMP-9999) must be configured in Active Directory.\n- To request a new mouse or keyword, the manager must submit a request.\n\nBroad Company Vision 2025:\nThe company is moving heavily towards AI-driven workflows. We will be automating repetitive support tasks using large language models and vector databases. The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets. Customer support processes will also undergo an overhaul to speed up ticket classification."
+      ]
+    },
+    {
+      "question": "According to the 2025 vision, what is the goal for MTTR?",
+      "ground_truth": "The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets.",
+      "contexts": []
+    },
+    {
+      "question": "How do new hires receive their equipment?",
+      "ground_truth": "New hires receive their laptop on day 1. Their Employee ID must be configured in Active Directory.",
+      "contexts": []
+    },
+    {
+      "question": "What should a manager do to request a new mouse?",
+      "ground_truth": "To request a new mouse or keyword, the manager must submit a request.",
+      "contexts": []
+    }
+  ],
+  "bgem3_native": [
+    {
+      "question": "What is the status of TCK-9942?",
+      "ground_truth": "The status of TCK-9942 is IN PROGRESS.",
+      "contexts": [
+        "COMPANY KNOWLEDGE BASE - IT SUPPORT TICKETS AND ONBOARDING\n\nDocument Type: IT Troubleshooting Guide\n\nTicket ID: TCK-9942\nStatus: IN PROGRESS\nAssigned to: EMP-1234\nDescription: The main office router in Building B is experiencing intermittent packet loss. We have rebooted the switch, but the issue persists. The VPN tunnel is also going down occasionally, causing disconnects for remote workers trying to access internal resources.\nResolution Steps Taken: \n1. Restarted Cisco router.\n2. Flushed DNS cache on the main server.\n3. Checking for firmware updates on the edge firewall.\n\nTicket ID: TCK-1001\nStatus: RESOLVED\nAssigned to: EMP-5678\nDescription: User forgot active directory password and is locked out of their laptop.\nResolution Steps Taken: Use the admin console to reset the password and provide a temporary one to the user. User successfully logged in.\n\nDocument Type: HR Policy\nEmployee Onboarding Process:\n- New hires will receive their laptop on day 1. Employee ID (e.g. EMP-9999) must be configured in Active Directory.\n- To request a new mouse or keyword, the manager must submit a request.\n\nBroad Company Vision 2025:\nThe company is moving heavily towards AI-driven workflows. We will be automating repetitive support tasks using large language models and vector databases. The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets. Customer support processes will also undergo an overhaul to speed up ticket classification."
+      ]
+    },
+    {
+      "question": "What happened to the main office router in Building B?",
+      "ground_truth": "It was experiencing intermittent packet loss.",
+      "contexts": [
+        "COMPANY KNOWLEDGE BASE - IT SUPPORT TICKETS AND ONBOARDING\n\nDocument Type: IT Troubleshooting Guide\n\nTicket ID: TCK-9942\nStatus: IN PROGRESS\nAssigned to: EMP-1234\nDescription: The main office router in Building B is experiencing intermittent packet loss. We have rebooted the switch, but the issue persists. The VPN tunnel is also going down occasionally, causing disconnects for remote workers trying to access internal resources.\nResolution Steps Taken: \n1. Restarted Cisco router.\n2. Flushed DNS cache on the main server.\n3. Checking for firmware updates on the edge firewall.\n\nTicket ID: TCK-1001\nStatus: RESOLVED\nAssigned to: EMP-5678\nDescription: User forgot active directory password and is locked out of their laptop.\nResolution Steps Taken: Use the admin console to reset the password and provide a temporary one to the user. User successfully logged in.\n\nDocument Type: HR Policy\nEmployee Onboarding Process:\n- New hires will receive their laptop on day 1. Employee ID (e.g. EMP-9999) must be configured in Active Directory.\n- To request a new mouse or keyword, the manager must submit a request.\n\nBroad Company Vision 2025:\nThe company is moving heavily towards AI-driven workflows. We will be automating repetitive support tasks using large language models and vector databases. The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets. Customer support processes will also undergo an overhaul to speed up ticket classification."
+      ]
+    },
+    {
+      "question": "According to the 2025 vision, what is the goal for MTTR?",
+      "ground_truth": "The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets.",
+      "contexts": [
+        "COMPANY KNOWLEDGE BASE - IT SUPPORT TICKETS AND ONBOARDING\n\nDocument Type: IT Troubleshooting Guide\n\nTicket ID: TCK-9942\nStatus: IN PROGRESS\nAssigned to: EMP-1234\nDescription: The main office router in Building B is experiencing intermittent packet loss. We have rebooted the switch, but the issue persists. The VPN tunnel is also going down occasionally, causing disconnects for remote workers trying to access internal resources.\nResolution Steps Taken: \n1. Restarted Cisco router.\n2. Flushed DNS cache on the main server.\n3. Checking for firmware updates on the edge firewall.\n\nTicket ID: TCK-1001\nStatus: RESOLVED\nAssigned to: EMP-5678\nDescription: User forgot active directory password and is locked out of their laptop.\nResolution Steps Taken: Use the admin console to reset the password and provide a temporary one to the user. User successfully logged in.\n\nDocument Type: HR Policy\nEmployee Onboarding Process:\n- New hires will receive their laptop on day 1. Employee ID (e.g. EMP-9999) must be configured in Active Directory.\n- To request a new mouse or keyword, the manager must submit a request.\n\nBroad Company Vision 2025:\nThe company is moving heavily towards AI-driven workflows. We will be automating repetitive support tasks using large language models and vector databases. The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets. Customer support processes will also undergo an overhaul to speed up ticket classification."
+      ]
+    },
+    {
+      "question": "How do new hires receive their equipment?",
+      "ground_truth": "New hires receive their laptop on day 1. Their Employee ID must be configured in Active Directory.",
+      "contexts": []
+    },
+    {
+      "question": "What should a manager do to request a new mouse?",
+      "ground_truth": "To request a new mouse or keyword, the manager must submit a request.",
+      "contexts": [
+        "COMPANY KNOWLEDGE BASE - IT SUPPORT TICKETS AND ONBOARDING\n\nDocument Type: IT Troubleshooting Guide\n\nTicket ID: TCK-9942\nStatus: IN PROGRESS\nAssigned to: EMP-1234\nDescription: The main office router in Building B is experiencing intermittent packet loss. We have rebooted the switch, but the issue persists. The VPN tunnel is also going down occasionally, causing disconnects for remote workers trying to access internal resources.\nResolution Steps Taken: \n1. Restarted Cisco router.\n2. Flushed DNS cache on the main server.\n3. Checking for firmware updates on the edge firewall.\n\nTicket ID: TCK-1001\nStatus: RESOLVED\nAssigned to: EMP-5678\nDescription: User forgot active directory password and is locked out of their laptop.\nResolution Steps Taken: Use the admin console to reset the password and provide a temporary one to the user. User successfully logged in.\n\nDocument Type: HR Policy\nEmployee Onboarding Process:\n- New hires will receive their laptop on day 1. Employee ID (e.g. EMP-9999) must be configured in Active Directory.\n- To request a new mouse or keyword, the manager must submit a request.\n\nBroad Company Vision 2025:\nThe company is moving heavily towards AI-driven workflows. We will be automating repetitive support tasks using large language models and vector databases. The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets. Customer support processes will also undergo an overhaul to speed up ticket classification."
+      ]
+    }
+  ]
+}

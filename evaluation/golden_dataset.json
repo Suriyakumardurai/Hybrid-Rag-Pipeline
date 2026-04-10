@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the status of TCK-9942?",
+    "ground_truth": "The status of TCK-9942 is IN PROGRESS."
+  },
+  {
+    "question": "What happened to the main office router in Building B?",
+    "ground_truth": "It was experiencing intermittent packet loss."
+  },
+  {
+    "question": "According to the 2025 vision, what is the goal for MTTR?",
+    "ground_truth": "The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets."
+  },
+  {
+    "question": "How do new hires receive their equipment?",
+    "ground_truth": "New hires receive their laptop on day 1. Their Employee ID must be configured in Active Directory."
+  },
+  {
+    "question": "What should a manager do to request a new mouse?",
+    "ground_truth": "To request a new mouse or keyword, the manager must submit a request."
+  }
+]

@@ -1,0 +1,25 @@
+[project]
+name = "hybrid rag"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "FlagEmbedding",
+    "datasets",
+    "langchain_text_splitters",
+    "numpy",
+    "openpyxl",
+    "pandas",
+    "pinecone",
+    "pinecone_text",
+    "python-dotenv",
+    "ragas",
+    "reranking",
+    "routing",
+    "sentence_transformers",
+]
+
+[dependency-groups.dev]
+dependencies = [
+]

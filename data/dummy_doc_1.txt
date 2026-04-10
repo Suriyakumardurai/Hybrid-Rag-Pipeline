@@ -1,0 +1,26 @@
+COMPANY KNOWLEDGE BASE - IT SUPPORT TICKETS AND ONBOARDING
+
+Document Type: IT Troubleshooting Guide
+
+Ticket ID: TCK-9942
+Status: IN PROGRESS
+Assigned to: EMP-1234
+Description: The main office router in Building B is experiencing intermittent packet loss. We have rebooted the switch, but the issue persists. The VPN tunnel is also going down occasionally, causing disconnects for remote workers trying to access internal resources.
+Resolution Steps Taken: 
+1. Restarted Cisco router.
+2. Flushed DNS cache on the main server.
+3. Checking for firmware updates on the edge firewall.
+
+Ticket ID: TCK-1001
+Status: RESOLVED
+Assigned to: EMP-5678
+Description: User forgot active directory password and is locked out of their laptop.
+Resolution Steps Taken: Use the admin console to reset the password and provide a temporary one to the user. User successfully logged in.
+
+Document Type: HR Policy
+Employee Onboarding Process:
+- New hires will receive their laptop on day 1. Employee ID (e.g. EMP-9999) must be configured in Active Directory.
+- To request a new mouse or keyword, the manager must submit a request.
+
+Broad Company Vision 2025:
+The company is moving heavily towards AI-driven workflows. We will be automating repetitive support tasks using large language models and vector databases. The goal is a 40% reduction in mean-time-to-resolution (MTTR) for IT network tickets. Customer support processes will also undergo an overhaul to speed up ticket classification.
